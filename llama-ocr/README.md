@@ -1,34 +1,36 @@
+# Photo to Electronic Document Converter
 
-# LLama3.2-OCR
+This Streamlit app converts each photographed document into a clean electronic document using `llama3.2-vision` through Ollama.
 
-This project leverages Llama 3.2 vision and Streamlit to create a 100% locally running OCR app.
+## Features
+
+- Upload one or multiple document photos.
+- Extract text from every photo.
+- Keep structure in Markdown format (titles, lists, and readable sections).
+- Download one merged electronic document as a `.md` file.
 
 ## Installation and setup
 
-**Setup Ollama**:
+1. **Install Ollama**
+
    ```bash
-   # setup ollama on linux 
    curl -fsSL https://ollama.com/install.sh | sh
-   # pull llama 3.2 vision model
-   ollama run llama3.2-vision 
+   ollama run llama3.2-vision
    ```
 
+2. **Install dependencies**
 
-**Install Dependencies**:
-   Ensure you have Python 3.11 or later installed.
    ```bash
-   pip install streamlit ollama
+   pip install streamlit ollama pillow
    ```
 
----
+3. **Run the app**
 
-## 📬 Stay Updated with Our Newsletter!
-**Get a FREE Data Science eBook** 📖 with 150+ essential lessons in Data Science when you subscribe to our newsletter! Stay in the loop with the latest tutorials, insights, and exclusive resources. [Subscribe now!](https://join.dailydoseofds.com)
+   ```bash
+   streamlit run app.py
+   ```
 
-[![Daily Dose of Data Science Newsletter](https://github.com/patchy631/ai-engineering/blob/main/resources/join_ddods.png)](https://join.dailydoseofds.com)
+## Notes
 
----
-
-## Contribution
-
-Contributions are welcome! Please fork the repository and submit a pull request with your improvements.
+- OCR quality depends on image quality (lighting, blur, and resolution).
+- For best results, use straight and high-resolution photos.
